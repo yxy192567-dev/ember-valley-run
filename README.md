@@ -1,5 +1,11 @@
 # Ember Valley Run
 
+![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/yxy192567-dev/ember-valley-run/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/yxy192567-dev/ember-valley-run/reward.svg)
+
+Bounty: https://make.fun/bounty/best-flight-game-20261219-1200
+
 A complete, original, offline desktop-browser flight game made for the make.fun
 bounty "Make the best flight game" (best-flight-game-20261219-1200).
 
